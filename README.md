@@ -7,7 +7,7 @@
  
 <img align="left" src="https://github.com/user-attachments/assets/798599f5-13b6-476f-a056-f8e8af5fa6f4" />
 <img width="550" height="102" alt="image" src="https://github.com/user-attachments/assets/6330eb85-dbb6-4bcf-91a3-232df5682ff2" />
-${color\{#ff1b1c} \Susie\space got\space your\space number}$
+${\color{#ff1b1c} \Susie\space got\space your\space number}$
 and Susie ain't your friend
 Look who took you under with seven inches in
 Blood is on the dance floor, blood is on the knife
