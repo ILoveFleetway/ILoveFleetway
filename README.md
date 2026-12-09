@@ -6,6 +6,10 @@
  <a href="https://fleetwaysonic1.atabook.org"></i>Ata</i></a> ⋆˚꩜｡  <a href="https://fleetwayspage2.straw.page"></i>Straw</i></a> ⋆˚꩜｡ 
  
 <img align="left" src="https://github.com/user-attachments/assets/798599f5-13b6-476f-a056-f8e8af5fa6f4" />
+Susie got your number and Susie ain't your friend
+Look who took you under with seven inches in
+Blood is on the dance floor, blood is on the knife
+Susie's got your number and Susie says it's right
 
 IM USUALLY IN STH AREA OR WITH MY PALS!
 
