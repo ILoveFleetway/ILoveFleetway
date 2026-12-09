@@ -7,7 +7,7 @@
  
 <img align="left" src="https://github.com/user-attachments/assets/798599f5-13b6-476f-a056-f8e8af5fa6f4" />
 <img width="550" height="102" alt="image" src="https://github.com/user-attachments/assets/6330eb85-dbb6-4bcf-91a3-232df5682ff2" />
-${\color{#e5b1c5} I \space don't \space know \space what \space to \space feel \space or \space do \space at \space this \space time,}$
+${\color{#e5b1c5} Susie\space got\space your\,}$
 and Susie ain't your friend
 Look who took you under with seven inches in
 Blood is on the dance floor, blood is on the knife
