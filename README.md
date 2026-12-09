@@ -1,5 +1,5 @@
 BLOOD ON THE DANCE FLOOR
-<img width="1280" height="102" alt="image" src="https://github.com/user-attachments/assets/002158f5-7517-4b77-b47f-2078c199838b" />
+<img width="1280" height="102" alt="image" src="https://github.com/user-attachments/assets/751fc332-c971-4e28-8eb3-0b7b4eeec727" />
 
 <img width="45" height="45" alt="Image" src="https://github.com/user-attachments/assets/1b46b6bf-38b6-43e1-8843-7cf3aa0176ad" /> ${\color{#ed3d7b} \@TheRoseOfDawn}$ <a href="https://github.com/TheRoseOfDawn"></i>Ron!</i></a> ${\color{#f16393} RON\space IS\space MY\space BESTEST\space FRIEND!\space Love\space her!\space <3}$ ${\color{#f38fb3} \(check\space her\space strawpage\space shes\space so\space cool!)}$
  
