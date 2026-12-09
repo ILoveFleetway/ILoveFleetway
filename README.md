@@ -11,7 +11,7 @@ Susie got your number and Susie ain't your friend
 Look who took you under with seven inches in
 Blood is on the dance floor, blood is on the knife
 Susie's got your number and Susie says it's right
-<img width="510" height="102" alt="image" src="https://github.com/user-attachments/assets/6330eb85-dbb6-4bcf-91a3-232df5682ff2" />
+<img width="550" height="102" alt="image" src="https://github.com/user-attachments/assets/6330eb85-dbb6-4bcf-91a3-232df5682ff2" />
 
 IM USUALLY IN STH AREA OR WITH MY PALS!
 
