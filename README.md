@@ -5,10 +5,7 @@
  
  <a href="https://fleetwaysonic1.atabook.org"></i>Ata</i></a> ⋆˚꩜｡  <a href="https://fleetwayspage2.straw.page"></i>Straw</i></a> ⋆˚꩜｡ 
  
-OH AND AGAIN PLEASE DO NOT ASK ABOUT MY QUILLS OR SKINS I DO NOT WANT ANYONE TO COPY MY SKINS OR TAKE INSPO!! THANK U!^^
-I AM AN ADULT. IM MAINLY ON PT, MINECRAFT AND SOMETIMES ON ROBLOX
-I AM MAKING MY OWN FLEETWAY GAME 
-
+<img align="left" src="https://files.catbox.moe/iitmit.webp" witdh="450" height="490">
 
 IM USUALLY IN STH AREA OR WITH MY PALS!
 
