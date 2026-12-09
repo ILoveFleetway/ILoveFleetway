@@ -6,7 +6,7 @@
  <a href="https://fleetwaysonic1.atabook.org"></i>Ata</i></a> ⋆˚꩜｡  <a href="https://fleetwayspage2.straw.page"></i>Straw</i></a> ⋆˚꩜｡ 
  
 <img align="left" src="https://github.com/user-attachments/assets/798599f5-13b6-476f-a056-f8e8af5fa6f4" />
-<img width="1280" height="102" alt="image" src="https://github.com/user-attachments/assets/6330eb85-dbb6-4bcf-91a3-232df5682ff2" />
+<img width="100" height="102" alt="image" src="https://github.com/user-attachments/assets/6330eb85-dbb6-4bcf-91a3-232df5682ff2" />
 Susie got your number and Susie ain't your friend
 Look who took you under with seven inches in
 Blood is on the dance floor, blood is on the knife
