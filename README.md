@@ -5,7 +5,7 @@
  
  <a href="https://fleetwaysonic1.atabook.org"></i>Ata</i></a> ⋆˚꩜｡  <a href="https://fleetwayspage2.straw.page"></i>Straw</i></a> ⋆˚꩜｡ 
  
-<img align="left" src="https://github.com/user-attachments/assets/798599f5-13b6-476f-a056-f8e8af5fa6f4" /> witdh="450" height="490">
+<img align="left" src="https://github.com/user-attachments/assets/798599f5-13b6-476f-a056-f8e8af5fa6f4" />
 
 IM USUALLY IN STH AREA OR WITH MY PALS!
 
